@@ -35,15 +35,15 @@ JSN-SR04T Sensor Details (elk):
 
 | Component    | Pin Type | GPIO | Functie                         |
 |--------------|----------|------|---------------------------------|
-| Sensor 1     | TRIG     | 13   | Trigger pulse voor meting       |
-| Sensor 1     | ECHO     | 12   | Echo ontvangst                  |
-| Sensor 2     | TRIG     | 14   | Trigger pulse voor meting       |
-| Sensor 2     | ECHO     | 27   | Echo ontvangst                  |
-| Sensor 3     | TRIG     | 26   | Trigger pulse voor meting       |
-| Sensor 3     | ECHO     | 25   | Echo ontvangst                  |
-| Sensor 4     | TRIG     | 33   | Trigger pulse voor meting       |
-| Sensor 4     | ECHO     | 32   | Echo ontvangst                  |
-| Alle Sensoren| VCC      | VIN  | 5V voeding                      |
+| Sensor 1     | TRIG     | 0    | Trigger pulse voor meting       |
+| Sensor 1     | ECHO     | 1    | Echo ontvangst                  |
+| Sensor 2     | TRIG     | 2    | Trigger pulse voor meting       |
+| Sensor 2     | ECHO     | 4    | Echo ontvangst                  |
+| Sensor 3     | TRIG     | 5    | Trigger pulse voor meting       |
+| Sensor 3     | ECHO     | 6    | Echo ontvangst                  |
+| Sensor 4     | TRIG     | 7    | Trigger pulse voor meting       |
+| Sensor 4     | ECHO     | 8    | Echo ontvangst                  |
+| Alle Sensoren| VCC      | 5V   | 5V voeding (extern of VIN)      |
 | Alle Sensoren| GND      | GND  | Ground                          |
 
 ## Receiver ESP32
